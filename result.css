@@ -1,0 +1,27 @@
+
+body {
+    background: #222;
+    font-family: 'Open Sans', sans-serif;
+    background-image: url('https://plus.unsplash.com/premium_photo-1671229652411-4468b946b787?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    background-repeat: no-repeat;
+}
+
+.dmain{
+    padding-right:400px ;
+    padding-left: 300px;
+}
+.weather{
+    background-color:  #000000d0;
+    color: white;
+    padding-right:500px ;
+    padding-left: 45px;
+   
+}
+
+.city{
+    padding-top: 10px;
+}
+
+.wind{
+    padding-bottom: 10px;
+}

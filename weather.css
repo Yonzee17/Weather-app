@@ -1,0 +1,113 @@
+/*
+Student Name: Manish Yonjan
+Student ID  : 2417560
+*/
+*{
+    margin: 0%;
+    border: 0;
+}
+.dai{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 200px;
+}
+body {
+    background: #222;
+    font-family: 'Open Sans', sans-serif;
+    background-image: url('https://plus.unsplash.com/premium_photo-1671229652411-4468b946b787?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    background-repeat: no-repeat;
+}
+
+
+.card {
+    background: #000000d0;
+    color: white;
+    padding: 30px;
+    border-radius: 30px;
+    width: 100%;
+    max-width: 420px;
+    margin: 20px;
+    
+}
+.search{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+button {
+    margin: 0.5em;
+    border-radius: 50%;
+    height: 44px;
+    width: 44px;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+    outline: none;
+    border: none;
+    outline: none;
+    background: #7c7c7c2b;
+    color: white;
+
+}
+
+
+input.search-bar {
+    padding: 0.5em 1em;
+    border-radius: 24px;
+    background: #7c7c7c2b;
+    color: white;
+    font-family: inherit;
+    font-size: 105%;
+    outline: none;
+    border: none;
+    outline: none;
+    width: calc(100% - 100px);
+
+}
+
+
+button:hover {
+    background: #7c7c7c66;
+}
+
+.temp{
+    margin: 0;
+    margin-bottom: 0.4em;
+}
+
+.flex{
+    display: flex;
+    align-items: center;
+}
+
+.description {
+    text-transform: capitalize;
+    margin-left: 8px;
+}
+
+
+.pressure{
+    margin: 0;
+    margin-bottom: 0.4em;
+}
+footer{
+    text-align: center;
+    background-color: #7c7c7c66;
+    margin-top: 127px;
+    
+}
+
+.goto{
+    margin: 0.5em;
+    border-radius: 50%;
+    height: 44px;
+    width: 44px;
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+    outline: none;
+    border: none;
+    outline: none;
+    background: #7c7c7c2b;
+    color: white;
+}
